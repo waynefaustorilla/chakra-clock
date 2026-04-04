@@ -1,0 +1,1 @@
+export type NeonColor = "cyan" | "magenta" | "lime" | "hotpink";
